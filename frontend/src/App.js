@@ -14,6 +14,8 @@ const AGENT_EMBEDS = {
     video: 'https://customer-assets.emergentagent.com/job_secure-purchase/artifacts/omwni9hb_IRIS%20SONRIENDO.mp4',
     type: 'iframe',
     src: 'https://studio.pickaxe.co/_embed/4JZV1Z4ILS?d=deployment-81a69ecc-5c6f-470d-a73a-000c757f0143',
+    description: 'Tu compañera inteligente para pensar mejor tu vida digital, personal y profesional. Es lúcida, empática y actual. Combina calidez humana con pensamiento claro y criterio propio. No actúa como gurú ni como coach motivacional. Camina al lado de la usuaria con serenidad, ayudándole a pensar mejor, ordenar ideas y ampliar perspectivas. IRIS inspira sin imponer, acompaña sin crear dependencia y aporta claridad sin simplificar en exceso.',
+    color: 'violet',
     starters: [
       "Tengo una sensación rara y no sé muy bien ponerle nombre.",
       "Estoy en un momento de cambio y me vendría bien ordenarlo.",
@@ -29,6 +31,8 @@ const AGENT_EMBEDS = {
     video: 'https://customer-assets.emergentagent.com/job_secure-purchase/artifacts/dt92tlhu_ALEX_Sonriendo.mp4',
     type: 'iframe',
     src: 'https://studio.pickaxe.co/_embed/8RFVFKY9G1?d=deployment-6a29f4be-4575-40b8-8578-ca0d1dfec707',
+    description: 'ALEX te ayuda a pensar mejor para avanzar mejor. Trabajo, dinero, decisiones, deporte, motor y tecnología explicados con claridad, enfoque práctico y criterio realista. Un apoyo claro para quien quiere mejorar sin perder el tiempo.',
+    color: 'emerald',
     starters: [
       "Tengo varias opciones delante y no sé cuál elegir.",
       "Quiero mejorar en mi trabajo o cambiar de rumbo.",
@@ -44,6 +48,8 @@ const AGENT_EMBEDS = {
     video: 'https://customer-assets.emergentagent.com/job_secure-purchase/artifacts/0otj3da8_UMBRAL_Sonriendo.mp4',
     type: 'iframe',
     src: 'https://studio.pickaxe.co/_embed/MHZQMHNIOM?d=deployment-39846572-366f-41d2-838c-08618baaa18e',
+    description: 'Un espacio de conversación para personas LGTBIQ+ que viven sus relaciones, su identidad y sus decisiones con libertad, con la calma necesaria, con conciencia y sin etiquetas impuestas. Y también UMBRAL es una importante ayuda a la hora de encontrar compras de interés.',
+    color: 'amber',
     starters: [
       "Estoy en un momento de cambio y quiero entenderme mejor.",
       "Quiero pensar una relación sin tener que encajarla en lo de siempre.",
