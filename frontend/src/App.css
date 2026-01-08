@@ -826,13 +826,13 @@ body {
   text-align: center;
   padding: 40px 20px;
   margin-top: 60px;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  color: #8888a8;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  color: #64748b;
 }
 
 .footer-secure {
   margin-top: 10px;
-  color: #4ade80;
+  color: #10b981;
   font-size: 0.9rem;
 }
 
