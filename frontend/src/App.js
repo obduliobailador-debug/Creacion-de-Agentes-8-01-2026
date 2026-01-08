@@ -488,6 +488,15 @@ const SuccessPage = () => {
 function App() {
   return (
     <div className="App">
+      {/* Círculos flotantes */}
+      <div className="floating-circles">
+        <div className="circle"></div>
+        <div className="circle"></div>
+        <div className="circle"></div>
+        <div className="circle"></div>
+        <div className="circle"></div>
+        <div className="circle"></div>
+      </div>
       {/* Rombos flotantes decorativos */}
       <div className="floating-shapes">
         <div className="diamond"></div>
@@ -500,6 +509,11 @@ function App() {
         <div className="diamond"></div>
         <div className="diamond"></div>
         <div className="diamond"></div>
+        {/* Serpentinas */}
+        <div className="serpentine"></div>
+        <div className="serpentine"></div>
+        <div className="serpentine"></div>
+        <div className="serpentine"></div>
       </div>
       <BrowserRouter>
         <Routes>
