@@ -11,6 +11,7 @@ const AGENT_EMBEDS = {
   iris: {
     name: 'IRIS',
     icon: '🔮',
+    video: 'https://customer-assets.emergentagent.com/job_secure-purchase/artifacts/omwni9hb_IRIS%20SONRIENDO.mp4',
     type: 'iframe',
     src: 'https://studio.pickaxe.co/_embed/4JZV1Z4ILS?d=deployment-81a69ecc-5c6f-470d-a73a-000c757f0143',
     starters: [
@@ -25,6 +26,7 @@ const AGENT_EMBEDS = {
   alex: {
     name: 'ALEX',
     icon: '🧠',
+    video: 'https://customer-assets.emergentagent.com/job_secure-purchase/artifacts/dt92tlhu_ALEX_Sonriendo.mp4',
     type: 'iframe',
     src: 'https://studio.pickaxe.co/_embed/8RFVFKY9G1?d=deployment-6a29f4be-4575-40b8-8578-ca0d1dfec707',
     starters: [
@@ -39,6 +41,7 @@ const AGENT_EMBEDS = {
   umbral: {
     name: 'UMBRAL',
     icon: '🌙',
+    video: 'https://customer-assets.emergentagent.com/job_secure-purchase/artifacts/0otj3da8_UMBRAL_Sonriendo.mp4',
     type: 'iframe',
     src: 'https://studio.pickaxe.co/_embed/MHZQMHNIOM?d=deployment-39846572-366f-41d2-838c-08618baaa18e',
     starters: [
@@ -49,6 +52,13 @@ const AGENT_EMBEDS = {
       "Siento que estoy entre decisiones y no quiero precipitarme."
     ]
   }
+};
+
+// Videos de los productos para las tarjetas
+const PRODUCT_VIDEOS = {
+  iris: 'https://customer-assets.emergentagent.com/job_secure-purchase/artifacts/omwni9hb_IRIS%20SONRIENDO.mp4',
+  alex: 'https://customer-assets.emergentagent.com/job_secure-purchase/artifacts/dt92tlhu_ALEX_Sonriendo.mp4',
+  umbral: 'https://customer-assets.emergentagent.com/job_secure-purchase/artifacts/0otj3da8_UMBRAL_Sonriendo.mp4'
 };
 
 // Product Card Component
