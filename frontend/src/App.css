@@ -280,7 +280,7 @@ body {
 .diamond:nth-child(1) {
   top: 20%;
   left: 10%;
-  animation: floatDiamond1 2.5s ease-in-out infinite;
+  animation: floatDiamond1 8s ease-in-out infinite;
 }
 
 .diamond:nth-child(2) {
@@ -289,7 +289,7 @@ body {
   width: 10px;
   height: 10px;
   background: linear-gradient(135deg, #14b8a6, #22d3ee);
-  animation: floatDiamond2 3s ease-in-out infinite;
+  animation: floatDiamond2 10s ease-in-out infinite;
 }
 
 .diamond:nth-child(3) {
@@ -298,7 +298,7 @@ body {
   width: 12px;
   height: 12px;
   background: linear-gradient(135deg, #06b6d4, #22d3ee);
-  animation: floatDiamond3 2s ease-in-out infinite;
+  animation: floatDiamond3 7s ease-in-out infinite;
 }
 
 .diamond:nth-child(4) {
@@ -306,7 +306,7 @@ body {
   right: 12%;
   width: 8px;
   height: 8px;
-  animation: floatDiamond1 2.8s ease-in-out infinite reverse;
+  animation: floatDiamond1 9s ease-in-out infinite reverse;
 }
 
 .diamond:nth-child(5) {
@@ -315,7 +315,7 @@ body {
   width: 10px;
   height: 10px;
   background: linear-gradient(135deg, #22d3ee, #14b8a6);
-  animation: floatDiamond2 2.2s ease-in-out infinite;
+  animation: floatDiamond2 7.5s ease-in-out infinite;
 }
 
 .diamond:nth-child(6) {
@@ -324,7 +324,7 @@ body {
   width: 12px;
   height: 12px;
   background: linear-gradient(135deg, #fb923c, #f97316);
-  animation: floatDiamond3 2.5s ease-in-out infinite;
+  animation: floatDiamond3 8.5s ease-in-out infinite;
 }
 
 .diamond:nth-child(7) {
@@ -333,7 +333,7 @@ body {
   width: 10px;
   height: 10px;
   background: linear-gradient(135deg, #f97316, #fbbf24);
-  animation: floatDiamond1 2.2s ease-in-out infinite;
+  animation: floatDiamond1 7s ease-in-out infinite;
 }
 
 .diamond:nth-child(8) {
@@ -342,7 +342,7 @@ body {
   width: 14px;
   height: 14px;
   background: linear-gradient(135deg, #14b8a6, #06b6d4);
-  animation: floatDiamond2 2.5s ease-in-out infinite reverse;
+  animation: floatDiamond2 9.5s ease-in-out infinite reverse;
 }
 
 .diamond:nth-child(9) {
@@ -351,7 +351,7 @@ body {
   width: 8px;
   height: 8px;
   background: linear-gradient(135deg, #22d3ee, #06b6d4);
-  animation: floatDiamond3 2s ease-in-out infinite;
+  animation: floatDiamond3 6.5s ease-in-out infinite;
 }
 
 .diamond:nth-child(10) {
@@ -360,7 +360,7 @@ body {
   width: 11px;
   height: 11px;
   background: linear-gradient(135deg, #fb923c, #f97316);
-  animation: floatDiamond1 2.3s ease-in-out infinite;
+  animation: floatDiamond1 8s ease-in-out infinite;
 }
 
 @keyframes floatDiamond1 {
