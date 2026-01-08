@@ -292,7 +292,19 @@ const AgentPage = () => {
     <div data-testid="agent-page" className={`agent-page-container ${colorClass}`}>
       <header className={`agent-header ${colorClass}`}>
         <div className="agent-header-content">
-          <span className="agent-header-icon">{agent.icon}</span>
+          {agent.video && (
+            <div className="agent-header-video-container">
+              <video 
+                className="agent-header-video" 
+                autoPlay 
+                loop 
+                muted 
+                playsInline
+              >
+                <source src={agent.video} type="video/mp4" />
+              </video>
+            </div>
+          )}
           <h1 className="agent-header-title">{agent.name}</h1>
         </div>
         <p className="agent-header-subtitle">Tu agente de IA está listo para ayudarte</p>
