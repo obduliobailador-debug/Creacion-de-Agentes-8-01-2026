@@ -57,6 +57,23 @@ const AGENT_EMBEDS = {
       "Quiero que me ayudes a hacer un estudio de mercado sobre... para hacer la mejor compra.",
       "Siento que estoy entre decisiones y no quiero precipitarme."
     ]
+  },
+  // Versión alternativa de UMBRAL para comparar
+  'umbral-champagne': {
+    name: 'UMBRAL',
+    icon: '🌙',
+    video: 'https://customer-assets.emergentagent.com/job_secure-purchase/artifacts/0otj3da8_UMBRAL_Sonriendo.mp4',
+    type: 'iframe',
+    src: 'https://studio.pickaxe.co/_embed/MHZQMHNIOM?d=deployment-39846572-366f-41d2-838c-08618baaa18e',
+    description: 'Un espacio de conversación para personas LGTBIQ+ que viven sus relaciones, su identidad y sus decisiones con libertad, con la calma necesaria, con conciencia y sin etiquetas impuestas. Y también UMBRAL es una importante ayuda a la hora de encontrar compras de interés.',
+    color: 'champagne',
+    starters: [
+      "Estoy en un momento de cambio y quiero entenderme mejor.",
+      "Quiero pensar una relación sin tener que encajarla en lo de siempre.",
+      "Hay algo en mi forma de vincularme que quiero mirar con calma.",
+      "Quiero que me ayudes a hacer un estudio de mercado sobre... para hacer la mejor compra.",
+      "Siento que estoy entre decisiones y no quiero precipitarme."
+    ]
   }
 };
 
