@@ -40,7 +40,14 @@ const AGENT_EMBEDS = {
     name: 'UMBRAL',
     icon: '🌙',
     type: 'iframe',
-    src: 'https://studio.pickaxe.co/_embed/MHZQMHNIOM?d=deployment-39846572-366f-41d2-838c-08618baaa18e'
+    src: 'https://studio.pickaxe.co/_embed/MHZQMHNIOM?d=deployment-39846572-366f-41d2-838c-08618baaa18e',
+    starters: [
+      "Estoy en un momento de cambio y quiero entenderme mejor.",
+      "Quiero pensar una relación sin tener que encajarla en lo de siempre.",
+      "Hay algo en mi forma de vincularme que quiero mirar con calma.",
+      "Quiero que me ayudes a hacer un estudio de mercado sobre... para hacer la mejor compra.",
+      "Siento que estoy entre decisiones y no quiero precipitarme."
+    ]
   }
 };
 
