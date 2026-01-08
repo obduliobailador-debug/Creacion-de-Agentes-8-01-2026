@@ -490,6 +490,7 @@ body {
   backdrop-filter: blur(10px);
   position: relative;
   overflow: hidden;
+  z-index: 2;
 }
 
 .hero-title {
