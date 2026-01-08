@@ -26,7 +26,15 @@ const AGENT_EMBEDS = {
     name: 'ALEX',
     icon: '🧠',
     type: 'iframe',
-    src: 'https://studio.pickaxe.co/_embed/8RFVFKY9G1?d=deployment-6a29f4be-4575-40b8-8578-ca0d1dfec707'
+    src: 'https://studio.pickaxe.co/_embed/8RFVFKY9G1?d=deployment-6a29f4be-4575-40b8-8578-ca0d1dfec707',
+    starters: [
+      "Tengo varias opciones delante y no sé cuál elegir.",
+      "Quiero mejorar en mi trabajo o cambiar de rumbo.",
+      "Quiero ordenar un proyecto o una idea que tengo en mente.",
+      "Necesito tomar una decisión importante y quiero hacerlo con cabeza.",
+      "Quiero mejorar mi rendimiento, mi foco o mi organización.",
+      "Quiero informarme mejor antes de tomar una decisión de compra (motor, tecnología, etc.)."
+    ]
   },
   umbral: {
     name: 'UMBRAL',
