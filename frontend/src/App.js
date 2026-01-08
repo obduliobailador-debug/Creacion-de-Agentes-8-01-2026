@@ -84,7 +84,7 @@ const ProductCard = ({ product, onBuy }) => {
   };
 
   return (
-    <div data-testid={`product-card-${product.id}`} className="product-card">
+    <div data-testid={`product-card-${product.id}`} className={`product-card product-card-${product.id}`}>
       <div className="product-video-container">
         {videoUrl ? (
           <video 
