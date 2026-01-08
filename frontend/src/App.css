@@ -173,6 +173,7 @@ body {
 /* Products Section */
 .products-section {
   padding: 20px 0;
+  position: relative;
 }
 
 .section-title {
@@ -180,11 +181,19 @@ body {
   font-size: 2.5rem;
   font-weight: 800;
   margin-bottom: 15px;
-  background: linear-gradient(135deg, #14b8a6 0%, #06b6d4 50%, #f97316 100%);
+  background: linear-gradient(135deg, #dc2626 0%, #ea580c 50%, #f97316 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+  background-size: 200% 200%;
+  animation: gradientMove 4s ease infinite;
   letter-spacing: -0.5px;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
 }
 
 .section-subtitle {
