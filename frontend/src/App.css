@@ -785,4 +785,34 @@ body {
   .agent-footer {
     flex-direction: column;
   }
+
+  /* Textos más grandes en móvil */
+  .agent-description-text {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    padding: 18px 20px;
+  }
+
+  .starters-title {
+    font-size: 1.1rem;
+  }
+
+  .starter-button {
+    padding: 16px 18px;
+    font-size: 1.1rem;
+  }
+
+  .starter-text {
+    font-size: 1.1rem;
+    line-height: 1.6;
+  }
+
+  .starter-icon {
+    font-size: 1.1rem;
+  }
+
+  .starters-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
 }
