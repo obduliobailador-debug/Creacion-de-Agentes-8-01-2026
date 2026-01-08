@@ -170,7 +170,7 @@ body {
   top: 30%;
   left: -120px;
   background: linear-gradient(90deg, transparent, #f97316, #fb923c, #fbbf24, transparent);
-  animation: serpentineMove1 6s linear infinite;
+  animation: serpentineMove1 18s linear infinite;
 }
 
 .serpentine:nth-child(2) {
@@ -178,7 +178,7 @@ body {
   right: -120px;
   width: 100px;
   background: linear-gradient(90deg, transparent, #14b8a6, #22d3ee, #06b6d4, transparent);
-  animation: serpentineMove2 7s linear infinite;
+  animation: serpentineMove2 22s linear infinite;
 }
 
 .serpentine:nth-child(3) {
@@ -187,7 +187,7 @@ body {
   width: 80px;
   height: 5px;
   background: linear-gradient(90deg, transparent, #8b5cf6, #a78bfa, #c4b5fd, transparent);
-  animation: serpentineMove1 5s linear infinite 1s;
+  animation: serpentineMove1 16s linear infinite 3s;
 }
 
 .serpentine:nth-child(4) {
@@ -195,7 +195,7 @@ body {
   right: -140px;
   width: 140px;
   background: linear-gradient(90deg, transparent, #ec4899, #f472b6, #f9a8d4, transparent);
-  animation: serpentineMove2 6.5s linear infinite 0.5s;
+  animation: serpentineMove2 20s linear infinite 2s;
 }
 
 @keyframes serpentineMove1 {
