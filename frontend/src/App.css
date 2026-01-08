@@ -794,9 +794,9 @@ body {
 
   /* Textos más grandes en móvil */
   .agent-description-text {
-    font-size: 1.15rem;
-    line-height: 1.8;
-    padding: 18px 20px;
+    font-size: 1.3rem;
+    line-height: 1.9;
+    padding: 22px 24px;
   }
 
   .starters-title {
