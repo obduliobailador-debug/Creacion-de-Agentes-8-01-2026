@@ -1347,49 +1347,63 @@ body {
 }
 
 .legal-notice {
-  background: rgba(239, 68, 68, 0.1);
-  border: 1px solid rgba(239, 68, 68, 0.2);
-  border-radius: 10px;
-  padding: 20px 25px;
-  color: #fca5a5;
-  font-size: 1.2rem;
+  background: rgba(239, 68, 68, 0.15);
+  border: 2px solid rgba(239, 68, 68, 0.4);
+  border-radius: 12px;
+  padding: 25px 30px;
+  color: #fecaca;
+  font-size: 1.5rem;
+  font-weight: 500;
   line-height: 1.7;
-  margin-bottom: 20px;
+  margin-bottom: 25px;
+  animation: pulseNotice 2s ease-in-out infinite;
+  box-shadow: 0 0 20px rgba(239, 68, 68, 0.2);
+}
+
+@keyframes pulseNotice {
+  0%, 100% { 
+    transform: scale(1); 
+    box-shadow: 0 0 20px rgba(239, 68, 68, 0.2);
+  }
+  50% { 
+    transform: scale(1.02); 
+    box-shadow: 0 0 30px rgba(239, 68, 68, 0.35);
+  }
 }
 
 .legal-update {
-  color: #64748b;
-  font-size: 1.1rem;
+  color: #94a3b8;
+  font-size: 1.2rem;
   font-style: italic;
-  margin-bottom: 30px;
+  margin-bottom: 35px;
   text-align: right;
 }
 
 .legal-clauses {
   display: flex;
   flex-direction: column;
-  gap: 25px;
+  gap: 28px;
 }
 
 .legal-clause {
   background: rgba(255, 255, 255, 0.03);
-  border-radius: 10px;
-  padding: 25px;
-  border-left: 3px solid #3b82f6;
+  border-radius: 12px;
+  padding: 28px;
+  border-left: 4px solid #3b82f6;
 }
 
 .legal-clause h4 {
-  color: #e2e8f0;
-  font-size: 1.25rem;
+  color: #f1f5f9;
+  font-size: 1.4rem;
   font-weight: 600;
-  margin-bottom: 12px;
+  margin-bottom: 15px;
 }
 
 .legal-clause p {
-  color: #94a3b8;
-  font-size: 1.15rem;
+  color: #cbd5e1;
+  font-size: 1.25rem;
   line-height: 1.8;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
 .legal-clause p:last-child {
@@ -1399,7 +1413,8 @@ body {
 .legal-clause a {
   color: #60a5fa;
   text-decoration: none;
-  font-size: 1.15rem;
+  font-size: 1.25rem;
+  font-weight: 500;
 }
 
 .legal-clause a:hover {
@@ -1407,11 +1422,11 @@ body {
 }
 
 .legal-final-update {
-  color: #64748b;
-  font-size: 1.05rem;
+  color: #94a3b8;
+  font-size: 1.15rem;
   text-align: center;
-  margin-top: 35px;
-  padding-top: 25px;
+  margin-top: 40px;
+  padding-top: 30px;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
