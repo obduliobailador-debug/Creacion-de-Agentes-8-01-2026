@@ -465,42 +465,42 @@ body {
 }
 
 /* Agent Color Themes */
-/* IRIS - Violet Pastel */
+/* IRIS - Slate/Gris Azulado (elegante y sofisticado) */
 .agent-theme-violet .agent-header {
-  background: linear-gradient(135deg, rgba(196, 181, 253, 0.3) 0%, rgba(221, 214, 254, 0.3) 100%);
+  background: linear-gradient(135deg, rgba(148, 163, 184, 0.3) 0%, rgba(203, 213, 225, 0.3) 100%);
 }
 
 .agent-theme-violet .agent-header-title {
-  background: linear-gradient(135deg, #a78bfa 0%, #c4b5fd 100%);
+  background: linear-gradient(135deg, #64748b 0%, #94a3b8 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
 .agent-theme-violet .agent-description-text {
-  border-left-color: #c4b5fd;
+  border-left-color: #94a3b8;
 }
 
 .agent-theme-violet .starter-button {
-  background: rgba(221, 214, 254, 0.85);
-  border-color: rgba(196, 181, 253, 0.6);
+  background: rgba(226, 232, 240, 0.9);
+  border-color: rgba(148, 163, 184, 0.5);
 }
 
 .agent-theme-violet .starter-button:hover {
-  background: rgba(221, 214, 254, 1);
-  border-color: rgba(167, 139, 250, 0.8);
+  background: rgba(226, 232, 240, 1);
+  border-color: rgba(100, 116, 139, 0.7);
 }
 
 .agent-theme-violet .starter-icon {
-  color: #7c3aed;
+  color: #475569;
 }
 
 .agent-theme-violet .starter-text {
-  color: #1f1f3a;
+  color: #1e293b;
 }
 
 .agent-theme-violet .agent-footer {
-  border-top-color: rgba(196, 181, 253, 0.3);
+  border-top-color: rgba(148, 163, 184, 0.3);
 }
 
 /* ALEX - Emerald Pastel */
