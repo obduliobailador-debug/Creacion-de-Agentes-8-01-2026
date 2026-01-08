@@ -488,6 +488,15 @@ const SuccessPage = () => {
 function App() {
   return (
     <div className="App">
+      {/* Rombos flotantes decorativos */}
+      <div className="floating-shapes">
+        <div className="diamond"></div>
+        <div className="diamond"></div>
+        <div className="diamond"></div>
+        <div className="diamond"></div>
+        <div className="diamond"></div>
+        <div className="diamond"></div>
+      </div>
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Home />} />
