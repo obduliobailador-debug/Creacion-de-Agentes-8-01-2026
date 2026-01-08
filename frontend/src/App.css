@@ -520,7 +520,8 @@ body {
 }
 
 .agent-theme-emerald .agent-description-text {
-  border-left-color: #6ee7b7;
+  border-right-color: #6ee7b7;
+  border-bottom-color: #6ee7b7;
 }
 
 .agent-theme-emerald .starter-button {
