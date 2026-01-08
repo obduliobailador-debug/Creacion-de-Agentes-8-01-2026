@@ -204,22 +204,22 @@ body {
 
 .form-input {
   padding: 14px 18px;
-  border: 2px solid rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(0, 0, 0, 0.1);
   border-radius: 10px;
-  background: rgba(255, 255, 255, 0.05);
-  color: #ffffff;
+  background: rgba(255, 255, 255, 0.9);
+  color: #1e293b;
   font-size: 1rem;
   transition: all 0.3s ease;
 }
 
 .form-input:focus {
   outline: none;
-  border-color: #667eea;
-  background: rgba(102, 126, 234, 0.1);
+  border-color: #06b6d4;
+  background: rgba(255, 255, 255, 1);
 }
 
 .form-input::placeholder {
-  color: #8888a8;
+  color: #94a3b8;
 }
 
 /* Buttons */
