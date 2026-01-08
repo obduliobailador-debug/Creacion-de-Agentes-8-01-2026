@@ -364,18 +364,31 @@ body {
 }
 
 @keyframes floatDiamond1 {
-  0%, 100% { transform: rotate(45deg) translateY(0) translateX(0); opacity: 0.25; }
-  50% { transform: rotate(45deg) translateY(-40px) translateX(25px); opacity: 0.45; }
+  0% { transform: rotate(45deg) translate(0, 0); opacity: 0.25; }
+  15% { transform: rotate(55deg) translate(30px, -45px); opacity: 0.4; }
+  30% { transform: rotate(35deg) translate(-20px, 25px); opacity: 0.3; }
+  45% { transform: rotate(60deg) translate(40px, -15px); opacity: 0.45; }
+  60% { transform: rotate(40deg) translate(-35px, -30px); opacity: 0.35; }
+  75% { transform: rotate(50deg) translate(25px, 40px); opacity: 0.4; }
+  90% { transform: rotate(38deg) translate(-15px, -20px); opacity: 0.3; }
+  100% { transform: rotate(45deg) translate(0, 0); opacity: 0.25; }
 }
 
 @keyframes floatDiamond2 {
-  0%, 100% { transform: rotate(45deg) translateY(0); opacity: 0.2; }
-  50% { transform: rotate(45deg) translateY(35px); opacity: 0.42; }
+  0% { transform: rotate(45deg) translate(0, 0); opacity: 0.2; }
+  20% { transform: rotate(30deg) translate(-40px, 35px); opacity: 0.38; }
+  40% { transform: rotate(55deg) translate(30px, -25px); opacity: 0.28; }
+  60% { transform: rotate(35deg) translate(-25px, -40px); opacity: 0.42; }
+  80% { transform: rotate(50deg) translate(35px, 30px); opacity: 0.32; }
+  100% { transform: rotate(45deg) translate(0, 0); opacity: 0.2; }
 }
 
 @keyframes floatDiamond3 {
-  0%, 100% { transform: rotate(45deg) translateX(0); opacity: 0.22; }
-  50% { transform: rotate(45deg) translateX(-30px); opacity: 0.4; }
+  0% { transform: rotate(45deg) translate(0, 0); opacity: 0.22; }
+  25% { transform: rotate(60deg) translate(-35px, -30px); opacity: 0.4; }
+  50% { transform: rotate(30deg) translate(40px, 25px); opacity: 0.3; }
+  75% { transform: rotate(55deg) translate(-20px, 35px); opacity: 0.38; }
+  100% { transform: rotate(45deg) translate(0, 0); opacity: 0.22; }
 }
 
 /* Partículas flotantes */
