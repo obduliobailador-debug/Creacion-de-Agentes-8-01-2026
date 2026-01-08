@@ -60,7 +60,7 @@ PRODUCTS = {
     'umbral': {
         'id': 'umbral',
         'name': 'UMBRAL',
-        'description': 'Un espacio de conversación para personas homosexuales que viven sus relaciones, su identidad y sus decisiones con libertad, conciencia y sin etiquetas impuestas. Y también una importante ayuda a la hora de ayudar en compras importantes.',
+        'description': 'Un espacio de conversación para personas LGTBIQ+ que viven sus relaciones, su identidad y sus decisiones con libertad, con la calma necesaria, con conciencia y sin etiquetas impuestas. Y también UMBRAL es una importante ayuda a la hora de encontrar compras de interés.',
         'price': 5000,
         'currency': 'eur',
         'access_url': f'{FRONTEND_URL}/agente/umbral',
