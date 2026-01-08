@@ -481,7 +481,8 @@ body {
 }
 
 .agent-theme-violet .agent-description-text {
-  border-left-color: #5eead4;
+  border-right-color: #5eead4;
+  border-bottom-color: #5eead4;
 }
 
 .agent-theme-violet .starter-button {
