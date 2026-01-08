@@ -559,6 +559,8 @@ body {
   text-align: center;
   transition: all 0.3s ease;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  position: relative;
+  z-index: 2;
 }
 
 .product-card:hover {
