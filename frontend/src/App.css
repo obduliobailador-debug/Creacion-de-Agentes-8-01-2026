@@ -559,7 +559,8 @@ body {
 }
 
 .agent-theme-amber .agent-description-text {
-  border-left-color: #fb923c;
+  border-right-color: #fb923c;
+  border-bottom-color: #fb923c;
 }
 
 .agent-theme-amber .starter-button {
