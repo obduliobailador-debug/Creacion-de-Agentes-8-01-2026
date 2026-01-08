@@ -1283,6 +1283,128 @@ body {
   font-size: 0.9rem;
 }
 
+/* Legal Footer */
+.legal-footer {
+  background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 0;
+}
+
+.legal-toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px 20px;
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.legal-toggle:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: #e2e8f0;
+}
+
+.legal-toggle-icon {
+  font-size: 0.8rem;
+  transition: transform 0.3s ease;
+}
+
+.legal-toggle-text {
+  font-weight: 500;
+}
+
+.legal-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 25px 40px;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.legal-notice {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: 10px;
+  padding: 15px 20px;
+  color: #fca5a5;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.legal-update {
+  color: #64748b;
+  font-size: 0.9rem;
+  font-style: italic;
+  margin-bottom: 25px;
+  text-align: right;
+}
+
+.legal-clauses {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.legal-clause {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 10px;
+  padding: 20px;
+  border-left: 3px solid #3b82f6;
+}
+
+.legal-clause h4 {
+  color: #e2e8f0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.legal-clause p {
+  color: #94a3b8;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 8px;
+}
+
+.legal-clause p:last-child {
+  margin-bottom: 0;
+}
+
+.legal-clause a {
+  color: #60a5fa;
+  text-decoration: none;
+}
+
+.legal-clause a:hover {
+  text-decoration: underline;
+}
+
+.legal-final-update {
+  color: #64748b;
+  font-size: 0.85rem;
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .hero-title {
