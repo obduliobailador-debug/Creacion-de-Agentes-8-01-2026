@@ -12,7 +12,15 @@ const AGENT_EMBEDS = {
     name: 'IRIS',
     icon: '🔮',
     type: 'iframe',
-    src: 'https://studio.pickaxe.co/_embed/4JZV1Z4ILS?d=deployment-81a69ecc-5c6f-470d-a73a-000c757f0143'
+    src: 'https://studio.pickaxe.co/_embed/4JZV1Z4ILS?d=deployment-81a69ecc-5c6f-470d-a73a-000c757f0143',
+    starters: [
+      "Tengo una sensación rara y no sé muy bien ponerle nombre.",
+      "Estoy en un momento de cambio y me vendría bien ordenarlo.",
+      "Quiero pensar con más claridad sobre una decisión.",
+      "Últimamente me noto un poco desconectada de mí.",
+      "No me pasa nada grave, pero algo no termina de encajar.",
+      "Quiero cuidarme mejor, pero sin exigirme más."
+    ]
   },
   alex: {
     name: 'ALEX',
