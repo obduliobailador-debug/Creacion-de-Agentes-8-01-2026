@@ -80,13 +80,13 @@ body {
   height: 15px;
   background: linear-gradient(135deg, #f97316, #fb923c);
   transform: rotate(45deg);
-  opacity: 0.2;
+  opacity: 0.25;
 }
 
 .diamond:nth-child(1) {
   top: 20%;
   left: 10%;
-  animation: floatDiamond1 7s ease-in-out infinite;
+  animation: floatDiamond1 4s ease-in-out infinite;
 }
 
 .diamond:nth-child(2) {
@@ -95,7 +95,7 @@ body {
   width: 10px;
   height: 10px;
   background: linear-gradient(135deg, #14b8a6, #22d3ee);
-  animation: floatDiamond2 9s ease-in-out infinite;
+  animation: floatDiamond2 5s ease-in-out infinite;
 }
 
 .diamond:nth-child(3) {
@@ -104,7 +104,7 @@ body {
   width: 12px;
   height: 12px;
   background: linear-gradient(135deg, #06b6d4, #22d3ee);
-  animation: floatDiamond3 6s ease-in-out infinite;
+  animation: floatDiamond3 3.5s ease-in-out infinite;
 }
 
 .diamond:nth-child(4) {
@@ -112,7 +112,7 @@ body {
   right: 12%;
   width: 8px;
   height: 8px;
-  animation: floatDiamond1 8s ease-in-out infinite reverse;
+  animation: floatDiamond1 4.5s ease-in-out infinite reverse;
 }
 
 .diamond:nth-child(5) {
@@ -121,7 +121,7 @@ body {
   width: 10px;
   height: 10px;
   background: linear-gradient(135deg, #22d3ee, #14b8a6);
-  animation: floatDiamond2 5s ease-in-out infinite;
+  animation: floatDiamond2 3s ease-in-out infinite;
 }
 
 .diamond:nth-child(6) {
@@ -130,22 +130,58 @@ body {
   width: 12px;
   height: 12px;
   background: linear-gradient(135deg, #fb923c, #f97316);
-  animation: floatDiamond3 7s ease-in-out infinite;
+  animation: floatDiamond3 4s ease-in-out infinite;
+}
+
+.diamond:nth-child(7) {
+  top: 15%;
+  right: 15%;
+  width: 10px;
+  height: 10px;
+  background: linear-gradient(135deg, #f97316, #fbbf24);
+  animation: floatDiamond1 3.5s ease-in-out infinite;
+}
+
+.diamond:nth-child(8) {
+  top: 50%;
+  right: 3%;
+  width: 14px;
+  height: 14px;
+  background: linear-gradient(135deg, #14b8a6, #06b6d4);
+  animation: floatDiamond2 4s ease-in-out infinite reverse;
+}
+
+.diamond:nth-child(9) {
+  top: 30%;
+  left: 2%;
+  width: 8px;
+  height: 8px;
+  background: linear-gradient(135deg, #22d3ee, #06b6d4);
+  animation: floatDiamond3 3s ease-in-out infinite;
+}
+
+.diamond:nth-child(10) {
+  top: 70%;
+  right: 8%;
+  width: 11px;
+  height: 11px;
+  background: linear-gradient(135deg, #fb923c, #f97316);
+  animation: floatDiamond1 3.5s ease-in-out infinite;
 }
 
 @keyframes floatDiamond1 {
-  0%, 100% { transform: rotate(45deg) translateY(0) translateX(0); opacity: 0.2; }
-  50% { transform: rotate(45deg) translateY(-30px) translateX(15px); opacity: 0.35; }
+  0%, 100% { transform: rotate(45deg) translateY(0) translateX(0); opacity: 0.25; }
+  50% { transform: rotate(45deg) translateY(-35px) translateX(20px); opacity: 0.4; }
 }
 
 @keyframes floatDiamond2 {
-  0%, 100% { transform: rotate(45deg) translateY(0); opacity: 0.15; }
-  50% { transform: rotate(45deg) translateY(25px); opacity: 0.3; }
+  0%, 100% { transform: rotate(45deg) translateY(0); opacity: 0.2; }
+  50% { transform: rotate(45deg) translateY(30px); opacity: 0.38; }
 }
 
 @keyframes floatDiamond3 {
-  0%, 100% { transform: rotate(45deg) translateX(0); opacity: 0.2; }
-  50% { transform: rotate(45deg) translateX(-20px); opacity: 0.3; }
+  0%, 100% { transform: rotate(45deg) translateX(0); opacity: 0.22; }
+  50% { transform: rotate(45deg) translateX(-25px); opacity: 0.38; }
 }
 
 /* Partículas flotantes */
