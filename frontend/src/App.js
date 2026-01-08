@@ -286,9 +286,11 @@ const AgentPage = () => {
     );
   }
 
+  const colorClass = `agent-theme-${agent.color || 'default'}`;
+
   return (
-    <div data-testid="agent-page" className="agent-page-container">
-      <header className="agent-header">
+    <div data-testid="agent-page" className={`agent-page-container ${colorClass}`}>
+      <header className={`agent-header ${colorClass}`}>
         <div className="agent-header-content">
           <span className="agent-header-icon">{agent.icon}</span>
           <h1 className="agent-header-title">{agent.name}</h1>
@@ -296,15 +298,22 @@ const AgentPage = () => {
         <p className="agent-header-subtitle">Tu agente de IA está listo para ayudarte</p>
       </header>
 
-      {/* Conversation Starters para IRIS */}
+      {/* Descripción del agente */}
+      {agent.description && (
+        <div className={`agent-description-section ${colorClass}`}>
+          <p className="agent-description-text">{agent.description}</p>
+        </div>
+      )}
+
+      {/* Conversation Starters */}
       {agent.starters && agent.starters.length > 0 && (
-        <div className="starters-section">
+        <div className={`starters-section ${colorClass}`}>
           <p className="starters-title">💡 Haz clic para copiar y pegar en el chat:</p>
           <div className="starters-grid">
             {agent.starters.map((starter, index) => (
               <button
                 key={index}
-                className={`starter-button ${copiedIndex === index ? 'copied' : ''}`}
+                className={`starter-button ${colorClass} ${copiedIndex === index ? 'copied' : ''}`}
                 onClick={() => handleStarterClick(starter, index)}
               >
                 <span className="starter-icon">◆</span>
@@ -333,7 +342,7 @@ const AgentPage = () => {
         )}
       </div>
 
-      <footer className="agent-footer">
+      <footer className={`agent-footer ${colorClass}`}>
         <p>© 2025 Psicolfis - {agent.name}</p>
         <button 
           className="back-link"
