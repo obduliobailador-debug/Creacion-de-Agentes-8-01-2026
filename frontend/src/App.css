@@ -105,6 +105,37 @@ body {
   to { transform: rotate(360deg); }
 }
 
+@keyframes sparkle1 {
+  0%, 100% { transform: translateY(0) scale(1); opacity: 0.2; }
+  50% { transform: translateY(-20px) scale(1.2); opacity: 0.4; }
+}
+
+@keyframes sparkle2 {
+  0%, 100% { transform: translateY(0) rotate(0deg); opacity: 0.2; }
+  50% { transform: translateY(15px) rotate(45deg); opacity: 0.35; }
+}
+
+/* Más partículas decorativas */
+.products-section::before {
+  content: '◇';
+  position: absolute;
+  top: 10%;
+  right: 15%;
+  font-size: 2rem;
+  color: rgba(6, 182, 212, 0.15);
+  animation: sparkle1 7s ease-in-out infinite reverse;
+}
+
+.products-section::after {
+  content: '•';
+  position: absolute;
+  bottom: 20%;
+  left: 10%;
+  font-size: 3rem;
+  color: rgba(249, 115, 22, 0.12);
+  animation: sparkle2 8s ease-in-out infinite;
+}
+
 /* Home Container */
 .home-container {
   max-width: 1200px;
