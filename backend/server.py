@@ -42,7 +42,7 @@ PRODUCTS = {
     'iris': {
         'id': 'iris',
         'name': 'IRIS',
-        'description': 'Agente de IA especializado en análisis emocional y apoyo psicológico',
+        'description': 'Tu compañera inteligente para pensar mejor tu vida digital, personal y profesional. Es lúcida, empática y actual. Combina calidez humana con pensamiento claro y criterio propio. No actúa como gurú ni como coach motivacional. Camina al lado de la usuaria con serenidad, ayudándole a pensar mejor, ordenar ideas y ampliar perspectivas. IRIS inspira sin imponer, acompaña sin crear dependencia y aporta claridad sin simplificar en exceso.',
         'price': 5000,  # En céntimos (50€)
         'currency': 'eur',
         'access_url': f'{FRONTEND_URL}/agente/iris',
@@ -51,7 +51,7 @@ PRODUCTS = {
     'alex': {
         'id': 'alex',
         'name': 'ALEX',
-        'description': 'Agente de IA para coaching y desarrollo personal',
+        'description': 'ALEX te ayuda a pensar mejor para avanzar mejor. Trabajo, dinero, decisiones, deporte, motor y tecnología explicados con claridad, enfoque práctico y criterio realista. Un apoyo claro para quien quiere mejorar sin perder el tiempo.',
         'price': 5000,
         'currency': 'eur',
         'access_url': f'{FRONTEND_URL}/agente/alex',
@@ -60,7 +60,7 @@ PRODUCTS = {
     'umbral': {
         'id': 'umbral',
         'name': 'UMBRAL',
-        'description': 'Agente de IA para exploración del subconsciente y crecimiento interior',
+        'description': 'Un espacio de conversación para personas homosexuales que viven sus relaciones, su identidad y sus decisiones con libertad, conciencia y sin etiquetas impuestas. Y también una importante ayuda a la hora de ayudar en compras importantes.',
         'price': 5000,
         'currency': 'eur',
         'access_url': f'{FRONTEND_URL}/agente/umbral',
