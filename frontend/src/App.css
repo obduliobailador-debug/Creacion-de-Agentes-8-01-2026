@@ -7,13 +7,78 @@
 
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background: linear-gradient(135deg, #fefefe 0%, #f8fafc 50%, #f1f5f9 100%);
+  background: linear-gradient(135deg, #e8f4fc 0%, #dbeafe 50%, #e0f2fe 100%);
   min-height: 100vh;
   color: #1a1a2e;
+  overflow-x: hidden;
 }
 
 .App {
   min-height: 100vh;
+  position: relative;
+}
+
+/* Elementos decorativos animados */
+.App::before,
+.App::after {
+  content: '';
+  position: fixed;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  opacity: 0.15;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.App::before {
+  top: 10%;
+  left: -100px;
+  background: linear-gradient(135deg, #f97316, #fb923c);
+  animation: floatLeft 8s ease-in-out infinite;
+}
+
+.App::after {
+  bottom: 10%;
+  right: -100px;
+  background: linear-gradient(135deg, #14b8a6, #06b6d4);
+  animation: floatRight 10s ease-in-out infinite;
+}
+
+@keyframes floatLeft {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-30px) rotate(10deg); }
+}
+
+@keyframes floatRight {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(30px) rotate(-10deg); }
+}
+
+/* Partículas flotantes */
+.home-container {
+  position: relative;
+  z-index: 1;
+}
+
+.home-container::before {
+  content: '◆';
+  position: fixed;
+  top: 20%;
+  left: 5%;
+  font-size: 1.5rem;
+  color: rgba(249, 115, 22, 0.2);
+  animation: sparkle1 6s ease-in-out infinite;
+}
+
+.home-container::after {
+  content: '◆';
+  position: fixed;
+  top: 60%;
+  right: 8%;
+  font-size: 1rem;
+  color: rgba(20, 184, 166, 0.2);
+  animation: sparkle2 5s ease-in-out infinite;
 }
 
 /* Loading & Error States */
