@@ -496,6 +496,10 @@ function App() {
         <div className="diamond"></div>
         <div className="diamond"></div>
         <div className="diamond"></div>
+        <div className="diamond"></div>
+        <div className="diamond"></div>
+        <div className="diamond"></div>
+        <div className="diamond"></div>
       </div>
       <BrowserRouter>
         <Routes>
