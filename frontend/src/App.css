@@ -467,7 +467,7 @@ body {
 /* Agent Color Themes */
 /* IRIS - Violet Pastel */
 .agent-theme-violet .agent-header {
-  background: linear-gradient(135deg, rgba(196, 181, 253, 0.25) 0%, rgba(221, 214, 254, 0.25) 100%);
+  background: linear-gradient(135deg, rgba(196, 181, 253, 0.3) 0%, rgba(221, 214, 254, 0.3) 100%);
 }
 
 .agent-theme-violet .agent-header-title {
@@ -482,14 +482,13 @@ body {
 }
 
 .agent-theme-violet .starter-button {
-  background: rgba(196, 181, 253, 0.25);
-  border-color: rgba(196, 181, 253, 0.4);
-  color: #1a1a2e;
+  background: rgba(221, 214, 254, 0.85);
+  border-color: rgba(196, 181, 253, 0.6);
 }
 
 .agent-theme-violet .starter-button:hover {
-  background: rgba(196, 181, 253, 0.4);
-  border-color: rgba(196, 181, 253, 0.6);
+  background: rgba(221, 214, 254, 1);
+  border-color: rgba(167, 139, 250, 0.8);
 }
 
 .agent-theme-violet .starter-icon {
@@ -497,7 +496,7 @@ body {
 }
 
 .agent-theme-violet .starter-text {
-  color: #1a1a2e;
+  color: #1f1f3a;
 }
 
 .agent-theme-violet .agent-footer {
@@ -506,7 +505,7 @@ body {
 
 /* ALEX - Emerald Pastel */
 .agent-theme-emerald .agent-header {
-  background: linear-gradient(135deg, rgba(167, 243, 208, 0.25) 0%, rgba(209, 250, 229, 0.25) 100%);
+  background: linear-gradient(135deg, rgba(167, 243, 208, 0.3) 0%, rgba(209, 250, 229, 0.3) 100%);
 }
 
 .agent-theme-emerald .agent-header-title {
@@ -521,14 +520,13 @@ body {
 }
 
 .agent-theme-emerald .starter-button {
-  background: rgba(167, 243, 208, 0.25);
-  border-color: rgba(167, 243, 208, 0.4);
-  color: #1a1a2e;
+  background: rgba(209, 250, 229, 0.85);
+  border-color: rgba(167, 243, 208, 0.6);
 }
 
 .agent-theme-emerald .starter-button:hover {
-  background: rgba(167, 243, 208, 0.4);
-  border-color: rgba(167, 243, 208, 0.6);
+  background: rgba(209, 250, 229, 1);
+  border-color: rgba(52, 211, 153, 0.8);
 }
 
 .agent-theme-emerald .starter-icon {
@@ -536,7 +534,7 @@ body {
 }
 
 .agent-theme-emerald .starter-text {
-  color: #1a1a2e;
+  color: #1f2f2a;
 }
 
 .agent-theme-emerald .agent-footer {
@@ -545,29 +543,28 @@ body {
 
 /* UMBRAL - Orange Pastel */
 .agent-theme-amber .agent-header {
-  background: linear-gradient(135deg, rgba(254, 215, 170, 0.25) 0%, rgba(255, 237, 213, 0.25) 100%);
+  background: linear-gradient(135deg, rgba(255, 200, 150, 0.3) 0%, rgba(255, 220, 180, 0.3) 100%);
 }
 
 .agent-theme-amber .agent-header-title {
-  background: linear-gradient(135deg, #fb923c 0%, #fdba74 100%);
+  background: linear-gradient(135deg, #f97316 0%, #fb923c 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
 .agent-theme-amber .agent-description-text {
-  border-left-color: #fdba74;
+  border-left-color: #fb923c;
 }
 
 .agent-theme-amber .starter-button {
-  background: rgba(254, 215, 170, 0.25);
-  border-color: rgba(254, 215, 170, 0.4);
-  color: #1a1a2e;
+  background: rgba(255, 237, 213, 0.85);
+  border-color: rgba(254, 215, 170, 0.6);
 }
 
 .agent-theme-amber .starter-button:hover {
-  background: rgba(254, 215, 170, 0.4);
-  border-color: rgba(254, 215, 170, 0.6);
+  background: rgba(255, 237, 213, 1);
+  border-color: rgba(251, 146, 60, 0.8);
 }
 
 .agent-theme-amber .starter-icon {
@@ -575,7 +572,7 @@ body {
 }
 
 .agent-theme-amber .starter-text {
-  color: #1a1a2e;
+  color: #2f1f1a;
 }
 
 .agent-theme-amber .agent-footer {
