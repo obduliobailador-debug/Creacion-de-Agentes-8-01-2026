@@ -6,6 +6,91 @@ import axios from "axios";
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
 
+// Legal Footer Component
+const LegalFooter = () => {
+  const [isExpanded, setIsExpanded] = useState(false);
+  const lastUpdated = "8 de enero de 2026";
+
+  return (
+    <div className="legal-footer">
+      <button 
+        className="legal-toggle"
+        onClick={() => setIsExpanded(!isExpanded)}
+        aria-expanded={isExpanded}
+      >
+        <span className="legal-toggle-icon">{isExpanded ? '▼' : '▶'}</span>
+        <span className="legal-toggle-text">
+          ⚖️ Aviso Legal y Condiciones de Uso
+        </span>
+      </button>
+      
+      {isExpanded && (
+        <div className="legal-content">
+          <p className="legal-notice">
+            <strong>AVISO:</strong> Cualquier persona que acceda, utilice o contrate los AGENTES, por el solo hecho de hacerlo, acepta las siguientes Cláusulas.
+          </p>
+          <p className="legal-update">Última actualización: {lastUpdated}</p>
+
+          <div className="legal-clauses">
+            <div className="legal-clause">
+              <h4>1. Naturaleza del servicio (IA, no humano)</h4>
+              <p>Los AGENTES son sistemas automatizados de inteligencia artificial. Sus respuestas pueden ser inexactas, incompletas, descontextualizadas o erróneas.</p>
+            </div>
+
+            <div className="legal-clause">
+              <h4>2. No es asesoramiento profesional</h4>
+              <p>Las respuestas de los AGENTES son información/orientación general y no sustituyen asesoramiento profesional (médico, legal, financiero, psicológico, u otros). El USUARIO debe consultar a un profesional cualificado cuando corresponda.</p>
+            </div>
+
+            <div className="legal-clause">
+              <h4>3. Decisiones y responsabilidad del USUARIO</h4>
+              <p>Cualquier decisión, acción, omisión o actitud que el USUARIO adopte basándose en respuestas de los AGENTES se realiza bajo su exclusiva responsabilidad. El USUARIO se compromete a verificar la información antes de actuar, especialmente en temas sensibles.</p>
+            </div>
+
+            <div className="legal-clause">
+              <h4>4. Emergencias</h4>
+              <p>Los AGENTES no son un servicio de emergencias. Ante riesgo para la vida o integridad, contacte con el <strong>112</strong> u otros servicios/profesionales competentes.</p>
+            </div>
+
+            <div className="legal-clause">
+              <h4>5. Enlaces y terceros</h4>
+              <p>Los AGENTES pueden incluir referencias o enlaces a contenidos de terceros. No se garantiza su disponibilidad, exactitud o idoneidad. El uso de dichos recursos es responsabilidad del USUARIO.</p>
+            </div>
+
+            <div className="legal-clause">
+              <h4>6. Uso indebido</h4>
+              <p>Queda prohibido usar los AGENTES para fines ilícitos, dañinos, fraudulentos o que vulneren derechos de terceros. Se podrá limitar o suspender el acceso ante usos abusivos.</p>
+            </div>
+
+            <div className="legal-clause">
+              <h4>7. Limitación de responsabilidad</h4>
+              <p>En la medida máxima permitida por la normativa aplicable, la responsabilidad total derivada del uso o imposibilidad de uso de los AGENTES quedará limitada al importe efectivamente pagado por el USUARIO por el servicio en los últimos 30 días.</p>
+              <p>Para aclarar, consultar o reclamar cualquier cuestión relacionada con el servicio, el USUARIO deberá contactar en: <a href="mailto:obdulio@psicolfis.net">obdulio@psicolfis.net</a></p>
+            </div>
+
+            <div className="legal-clause">
+              <h4>8. Protección de datos y privacidad</h4>
+              <p>El USUARIO debe evitar introducir datos personales innecesarios, especialmente datos sensibles. El tratamiento de datos se rige por la Política de Privacidad publicada en el sitio.</p>
+            </div>
+
+            <div className="legal-clause">
+              <h4>9. Modificaciones</h4>
+              <p>Estas cláusulas pueden actualizarse. La versión vigente será la publicada en esta página. El uso continuado del servicio implica aceptación de la versión publicada.</p>
+            </div>
+
+            <div className="legal-clause">
+              <h4>10. Ley aplicable y jurisdicción</h4>
+              <p>Se aplica la legislación española. Salvo norma imperativa en contrario, las partes se someten a los juzgados y tribunales de <strong>ZAMORA (ESPAÑA)</strong>.</p>
+            </div>
+          </div>
+
+          <p className="legal-final-update">Última actualización: {lastUpdated}</p>
+        </div>
+      )}
+    </div>
+  );
+};
+
 // Configuración de embeds de los agentes
 const AGENT_EMBEDS = {
   iris: {
