@@ -67,6 +67,7 @@ const ProductCard = ({ product, onBuy }) => {
   const [email, setEmail] = useState('');
   const [name, setName] = useState('');
   const [showForm, setShowForm] = useState(false);
+  const videoUrl = PRODUCT_VIDEOS[product.id];
 
   const handleBuy = async (e) => {
     e.preventDefault();
@@ -78,7 +79,21 @@ const ProductCard = ({ product, onBuy }) => {
 
   return (
     <div data-testid={`product-card-${product.id}`} className="product-card">
-      <div className="product-icon">{product.icon}</div>
+      <div className="product-video-container">
+        {videoUrl ? (
+          <video 
+            className="product-video" 
+            autoPlay 
+            loop 
+            muted 
+            playsInline
+          >
+            <source src={videoUrl} type="video/mp4" />
+          </video>
+        ) : (
+          <div className="product-icon">{product.icon}</div>
+        )}
+      </div>
       <h3 className="product-name">{product.name}</h3>
       <p className="product-description">{product.description}</p>
       <div className="product-price">{product.price / 100}€</div>
@@ -89,7 +104,7 @@ const ProductCard = ({ product, onBuy }) => {
           className="buy-button"
           onClick={() => setShowForm(true)}
         >
-          Comprar ahora
+          Lo Quiero
         </button>
       ) : (
         <form onSubmit={handleBuy} className="purchase-form">
