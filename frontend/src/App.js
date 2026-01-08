@@ -1,10 +1,32 @@
 import { useEffect, useState, useCallback } from "react";
 import "@/App.css";
-import { BrowserRouter, Routes, Route, useSearchParams, useNavigate } from "react-router-dom";
+import { BrowserRouter, Routes, Route, useSearchParams, useNavigate, useParams } from "react-router-dom";
 import axios from "axios";
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
+
+// Configuración de embeds de los agentes
+const AGENT_EMBEDS = {
+  iris: {
+    name: 'IRIS',
+    icon: '🔮',
+    type: 'iframe',
+    src: 'https://studio.pickaxe.co/_embed/4JZV1Z4ILS?d=deployment-c3a3b0fc-9f6c-4b1b-b488-26dbabda2cbd'
+  },
+  alex: {
+    name: 'ALEX',
+    icon: '🧠',
+    type: 'script',
+    deploymentId: 'deployment-6a29f4be-4575-40b8-8578-ca0d1dfec707'
+  },
+  umbral: {
+    name: 'UMBRAL',
+    icon: '🌙',
+    type: 'script',
+    deploymentId: 'deployment-39846572-366f-41d2-838c-08618baaa18e'
+  }
+};
 
 // Product Card Component
 const ProductCard = ({ product, onBuy }) => {
@@ -166,6 +188,79 @@ const Home = () => {
   );
 };
 
+// Agent Page - Embedded Agent
+const AgentPage = () => {
+  const { agentId } = useParams();
+  const navigate = useNavigate();
+  const agent = AGENT_EMBEDS[agentId?.toLowerCase()];
+
+  useEffect(() => {
+    // Para agentes tipo script, cargar el script de Pickaxe
+    if (agent && agent.type === 'script') {
+      const existingScript = document.querySelector('script[src="https://studio.pickaxe.co/api/embed/bundle.js"]');
+      if (!existingScript) {
+        const script = document.createElement('script');
+        script.src = 'https://studio.pickaxe.co/api/embed/bundle.js';
+        script.defer = true;
+        document.body.appendChild(script);
+      }
+    }
+  }, [agent]);
+
+  if (!agent) {
+    return (
+      <div className="agent-page-container">
+        <div className="agent-error">
+          <h1>Agente no encontrado</h1>
+          <p>El agente solicitado no existe o no tienes acceso.</p>
+          <button className="back-button" onClick={() => navigate('/')}>
+            Volver al inicio
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  return (
+    <div data-testid="agent-page" className="agent-page-container">
+      <header className="agent-header">
+        <div className="agent-header-content">
+          <span className="agent-header-icon">{agent.icon}</span>
+          <h1 className="agent-header-title">{agent.name}</h1>
+        </div>
+        <p className="agent-header-subtitle">Tu agente de IA está listo para ayudarte</p>
+      </header>
+
+      <div className="agent-embed-container">
+        {agent.type === 'iframe' ? (
+          <iframe
+            src={agent.src}
+            title={agent.name}
+            className="agent-iframe"
+            frameBorder="0"
+            allow="microphone"
+          />
+        ) : (
+          <div 
+            id={agent.deploymentId} 
+            className="agent-script-container"
+          />
+        )}
+      </div>
+
+      <footer className="agent-footer">
+        <p>© 2025 Psicolfis - {agent.name}</p>
+        <button 
+          className="back-link"
+          onClick={() => navigate('/')}
+        >
+          ← Volver a la tienda
+        </button>
+      </footer>
+    </div>
+  );
+};
+
 // Success Page - Post-payment
 const SuccessPage = () => {
   const [searchParams] = useSearchParams();
@@ -221,6 +316,9 @@ const SuccessPage = () => {
     );
   }
 
+  // Obtener el ID del agente para el enlace interno
+  const agentId = purchaseData.product_name.toLowerCase();
+
   return (
     <div data-testid="success-page" className="success-container">
       <div className="success-card">
@@ -241,15 +339,13 @@ const SuccessPage = () => {
 
         <div className="access-section">
           <h2>🚀 Accede a tu agente ahora</h2>
-          <a 
+          <button 
             data-testid="access-agent-btn"
-            href={purchaseData.access_url}
-            target="_blank"
-            rel="noopener noreferrer"
+            onClick={() => navigate(`/agente/${agentId}`)}
             className="access-button"
           >
             Abrir {purchaseData.product_name}
-          </a>
+          </button>
         </div>
 
         <div className="instructions">
@@ -289,6 +385,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/success" element={<SuccessPage />} />
+          <Route path="/agente/:agentId" element={<AgentPage />} />
         </Routes>
       </BrowserRouter>
     </div>
