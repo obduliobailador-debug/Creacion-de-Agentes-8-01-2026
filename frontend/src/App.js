@@ -224,6 +224,7 @@ const Home = () => {
 
       <section className="products-section">
         <h2 className="section-title">Nuestros Agentes</h2>
+        <p className="section-subtitle">✨ Descubre tu compañero de IA perfecto ✨</p>
         <div className="products-grid">
           {products.map((product) => (
             <ProductCard 
