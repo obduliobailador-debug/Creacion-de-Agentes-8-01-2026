@@ -585,6 +585,45 @@ body {
   border-top-color: rgba(254, 215, 170, 0.3);
 }
 
+/* UMBRAL Alternativo - Dorado Champagne (elegancia, calidez, valor) */
+.agent-theme-champagne .agent-header {
+  background: linear-gradient(135deg, rgba(250, 240, 220, 0.35) 0%, rgba(255, 248, 235, 0.35) 100%);
+}
+
+.agent-theme-champagne .agent-header-title {
+  background: linear-gradient(135deg, #b8960c 0%, #d4af37 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.agent-theme-champagne .agent-description-text {
+  border-right-color: #d4af37;
+  border-bottom-color: #d4af37;
+}
+
+.agent-theme-champagne .starter-button {
+  background: rgba(255, 251, 240, 0.92);
+  border-color: rgba(212, 175, 55, 0.4);
+}
+
+.agent-theme-champagne .starter-button:hover {
+  background: rgba(255, 251, 240, 1);
+  border-color: rgba(184, 150, 12, 0.6);
+}
+
+.agent-theme-champagne .starter-icon {
+  color: #92710c;
+}
+
+.agent-theme-champagne .starter-text {
+  color: #3d3215;
+}
+
+.agent-theme-champagne .agent-footer {
+  border-top-color: rgba(212, 175, 55, 0.3);
+}
+
 /* Conversation Starters Section */
 .starters-section {
   padding: 20px;
