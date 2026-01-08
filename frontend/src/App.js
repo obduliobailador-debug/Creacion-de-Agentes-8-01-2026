@@ -12,19 +12,19 @@ const AGENT_EMBEDS = {
     name: 'IRIS',
     icon: '🔮',
     type: 'iframe',
-    src: 'https://studio.pickaxe.co/_embed/4JZV1Z4ILS?d=deployment-c3a3b0fc-9f6c-4b1b-b488-26dbabda2cbd'
+    src: 'https://studio.pickaxe.co/_embed/4JZV1Z4ILS?d=deployment-81a69ecc-5c6f-470d-a73a-000c757f0143'
   },
   alex: {
     name: 'ALEX',
     icon: '🧠',
-    type: 'script',
-    deploymentId: 'deployment-6a29f4be-4575-40b8-8578-ca0d1dfec707'
+    type: 'iframe',
+    src: 'https://studio.pickaxe.co/_embed/8RFVFKY9G1?d=deployment-6a29f4be-4575-40b8-8578-ca0d1dfec707'
   },
   umbral: {
     name: 'UMBRAL',
     icon: '🌙',
-    type: 'script',
-    deploymentId: 'deployment-39846572-366f-41d2-838c-08618baaa18e'
+    type: 'iframe',
+    src: 'https://studio.pickaxe.co/_embed/MHZQMHNIOM?d=deployment-39846572-366f-41d2-838c-08618baaa18e'
   }
 };
 
