@@ -34,6 +34,9 @@ SMTP_PASSWORD = os.environ.get('SMTP_PASSWORD', '')
 SMTP_FROM_EMAIL = os.environ.get('SMTP_FROM_EMAIL', 'obdulio@psicolfis.net')
 SMTP_FROM_NAME = os.environ.get('SMTP_FROM_NAME', 'Psicolfis')
 
+# Frontend URL for agent pages
+FRONTEND_URL = os.environ.get('FRONTEND_URL', 'https://secure-purchase.preview.emergentagent.com')
+
 # Product configuration - Los 3 agentes de IA
 PRODUCTS = {
     'iris': {
@@ -42,7 +45,7 @@ PRODUCTS = {
         'description': 'Agente de IA especializado en análisis emocional y apoyo psicológico',
         'price': 5000,  # En céntimos (50€)
         'currency': 'eur',
-        'access_url': 'https://studio.pickaxe.co/STUDIOAN7CMJW118S6KTU/4JZV1Z4ILS',
+        'access_url': f'{FRONTEND_URL}/agente/iris',
         'icon': '🔮'
     },
     'alex': {
@@ -51,7 +54,7 @@ PRODUCTS = {
         'description': 'Agente de IA para coaching y desarrollo personal',
         'price': 5000,
         'currency': 'eur',
-        'access_url': 'https://studio.pickaxe.co/STUDIOAN7CMJW118S6KTU/8RFVFKY9G1',
+        'access_url': f'{FRONTEND_URL}/agente/alex',
         'icon': '🧠'
     },
     'umbral': {
@@ -60,7 +63,7 @@ PRODUCTS = {
         'description': 'Agente de IA para exploración del subconsciente y crecimiento interior',
         'price': 5000,
         'currency': 'eur',
-        'access_url': 'https://studio.pickaxe.co/STUDIOAN7CMJW118S6KTU/MHZQMHNIOM',
+        'access_url': f'{FRONTEND_URL}/agente/umbral',
         'icon': '🌙'
     }
 }
