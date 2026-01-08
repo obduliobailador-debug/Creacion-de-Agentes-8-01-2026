@@ -201,6 +201,17 @@ const AgentPage = () => {
   const { agentId } = useParams();
   const navigate = useNavigate();
   const agent = AGENT_EMBEDS[agentId?.toLowerCase()];
+  const [copiedIndex, setCopiedIndex] = useState(null);
+
+  const handleStarterClick = async (text, index) => {
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopiedIndex(index);
+      setTimeout(() => setCopiedIndex(null), 2000);
+    } catch (err) {
+      console.error('Error copying text:', err);
+    }
+  };
 
   useEffect(() => {
     // Para agentes tipo script, cargar el script de Pickaxe
@@ -238,6 +249,26 @@ const AgentPage = () => {
         </div>
         <p className="agent-header-subtitle">Tu agente de IA está listo para ayudarte</p>
       </header>
+
+      {/* Conversation Starters para IRIS */}
+      {agent.starters && agent.starters.length > 0 && (
+        <div className="starters-section">
+          <p className="starters-title">💡 Haz clic para copiar y pegar en el chat:</p>
+          <div className="starters-grid">
+            {agent.starters.map((starter, index) => (
+              <button
+                key={index}
+                className={`starter-button ${copiedIndex === index ? 'copied' : ''}`}
+                onClick={() => handleStarterClick(starter, index)}
+              >
+                <span className="starter-icon">◆</span>
+                <span className="starter-text">{starter}</span>
+                {copiedIndex === index && <span className="copied-badge">✓ Copiado</span>}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
 
       <div className="agent-embed-container">
         {agent.type === 'iframe' ? (
