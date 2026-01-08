@@ -239,6 +239,9 @@ const Home = () => {
         <p>© 2025 Psicolfis - Todos los derechos reservados</p>
         <p className="footer-secure">🔒 Pago seguro con Stripe</p>
       </footer>
+
+      {/* Faldón Legal */}
+      <LegalFooter />
     </div>
   );
 };
