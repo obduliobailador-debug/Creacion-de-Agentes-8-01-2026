@@ -432,6 +432,112 @@ body {
   font-size: 1rem;
 }
 
+/* Agent Description Section */
+.agent-description-section {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px 25px;
+  text-align: center;
+}
+
+.agent-description-text {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #c8c8e0;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 20px 25px;
+  border-radius: 12px;
+  border-left: 3px solid #667eea;
+}
+
+/* Agent Color Themes */
+/* IRIS - Violet */
+.agent-theme-violet .agent-header {
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.15) 0%, rgba(167, 139, 250, 0.15) 100%);
+}
+
+.agent-theme-violet .agent-header-title {
+  background: linear-gradient(135deg, #a78bfa 0%, #c4b5fd 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.agent-theme-violet .agent-description-text {
+  border-left-color: #a78bfa;
+}
+
+.agent-theme-violet .starter-button:hover {
+  background: rgba(139, 92, 246, 0.15);
+  border-color: rgba(139, 92, 246, 0.3);
+}
+
+.agent-theme-violet .starter-icon {
+  color: #a78bfa;
+}
+
+.agent-theme-violet .agent-footer {
+  border-top-color: rgba(139, 92, 246, 0.2);
+}
+
+/* ALEX - Emerald */
+.agent-theme-emerald .agent-header {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.15) 0%, rgba(52, 211, 153, 0.15) 100%);
+}
+
+.agent-theme-emerald .agent-header-title {
+  background: linear-gradient(135deg, #34d399 0%, #6ee7b7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.agent-theme-emerald .agent-description-text {
+  border-left-color: #34d399;
+}
+
+.agent-theme-emerald .starter-button:hover {
+  background: rgba(16, 185, 129, 0.15);
+  border-color: rgba(16, 185, 129, 0.3);
+}
+
+.agent-theme-emerald .starter-icon {
+  color: #34d399;
+}
+
+.agent-theme-emerald .agent-footer {
+  border-top-color: rgba(16, 185, 129, 0.2);
+}
+
+/* UMBRAL - Amber/Gold */
+.agent-theme-amber .agent-header {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.15) 0%, rgba(252, 211, 77, 0.15) 100%);
+}
+
+.agent-theme-amber .agent-header-title {
+  background: linear-gradient(135deg, #fbbf24 0%, #fcd34d 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.agent-theme-amber .agent-description-text {
+  border-left-color: #fbbf24;
+}
+
+.agent-theme-amber .starter-button:hover {
+  background: rgba(245, 158, 11, 0.15);
+  border-color: rgba(245, 158, 11, 0.3);
+}
+
+.agent-theme-amber .starter-icon {
+  color: #fbbf24;
+}
+
+.agent-theme-amber .agent-footer {
+  border-top-color: rgba(245, 158, 11, 0.2);
+}
+
 /* Conversation Starters Section */
 .starters-section {
   padding: 20px;
