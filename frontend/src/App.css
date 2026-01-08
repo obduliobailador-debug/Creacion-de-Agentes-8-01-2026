@@ -73,7 +73,7 @@ body {
   top: 40%;
   left: 2%;
   background: linear-gradient(135deg, #ec4899, #f472b6);
-  animation: chaosCircle1 12s ease-in-out infinite;
+  animation: chaosCircle1 20s ease-in-out infinite;
 }
 
 .circle:nth-child(2) {
@@ -82,7 +82,7 @@ body {
   top: 70%;
   right: 4%;
   background: linear-gradient(135deg, #8b5cf6, #a78bfa);
-  animation: chaosCircle2 14s ease-in-out infinite;
+  animation: chaosCircle2 24s ease-in-out infinite;
 }
 
 .circle:nth-child(3) {
@@ -91,7 +91,7 @@ body {
   top: 10%;
   right: 20%;
   background: linear-gradient(135deg, #eab308, #fbbf24);
-  animation: chaosCircle3 10s ease-in-out infinite;
+  animation: chaosCircle3 18s ease-in-out infinite;
 }
 
 .circle:nth-child(4) {
@@ -100,7 +100,7 @@ body {
   top: 55%;
   left: 12%;
   background: linear-gradient(135deg, #06b6d4, #22d3ee);
-  animation: chaosCircle4 13s ease-in-out infinite;
+  animation: chaosCircle4 22s ease-in-out infinite;
 }
 
 .circle:nth-child(5) {
@@ -109,7 +109,7 @@ body {
   top: 85%;
   right: 25%;
   background: linear-gradient(135deg, #10b981, #34d399);
-  animation: chaosCircle1 11s ease-in-out infinite reverse;
+  animation: chaosCircle1 19s ease-in-out infinite reverse;
 }
 
 .circle:nth-child(6) {
@@ -118,7 +118,7 @@ body {
   top: 25%;
   left: 18%;
   background: linear-gradient(135deg, #f43f5e, #fb7185);
-  animation: chaosCircle2 15s ease-in-out infinite;
+  animation: chaosCircle2 25s ease-in-out infinite;
 }
 
 @keyframes chaosCircle1 {
