@@ -81,9 +81,22 @@ body {
 
 .section-title {
   text-align: center;
-  font-size: 2rem;
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 15px;
+  background: linear-gradient(135deg, #14b8a6 0%, #06b6d4 50%, #f97316 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: -0.5px;
+}
+
+.section-subtitle {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #64748b;
   margin-bottom: 40px;
-  color: #ffffff;
+  font-style: italic;
 }
 
 .products-grid {
