@@ -482,10 +482,11 @@ body {
 
 .section-subtitle {
   text-align: center;
-  font-size: 1.2rem;
-  color: #64748b;
+  font-size: 1.6rem;
+  color: #475569;
   margin-bottom: 40px;
   font-style: italic;
+  font-weight: 500;
 }
 
 .products-grid {
